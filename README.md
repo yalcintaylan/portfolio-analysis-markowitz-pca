@@ -1,6 +1,6 @@
 # Multi-Currency Portfolio Analysis: Markowitz Optimization & PCA
 
-A quantitative portfolio analytics and optimization engine built in Python. It evaluates cross-border equity holdings across US exchanges (NYSE/NASDAQ) and Borsa Istanbul (BIST) by normalizing currency risk, eliminating asynchronous timezone lag, decomposing systemic risk via Principal Component Analysis (PCA), and solving for constrained Markowitz Maximum-Sharpe allocations.
+A personal quantitative portfolio analytics and optimization engine built in Python. It evaluates cross-border equity holdings across US exchanges (NYSE/NASDAQ) and Borsa Istanbul (BIST) by normalizing currency risk, eliminating asynchronous timezone lag, decomposing systemic risk via Principal Component Analysis (PCA), and solving for constrained Markowitz Maximum-Sharpe allocations.
 
 ## Methodology
 
